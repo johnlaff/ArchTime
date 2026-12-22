@@ -125,5 +125,5 @@ na `main` (exceto mudanças só de documentação), e o App Service faz o pull a
 ## Documentação canônica
 
 - [`AGENTS.md`](AGENTS.md) — instruções para agentes e contribuidores
-- [`CONTEXT.md`](CONTEXT.md) — glossário de domínio
+- [`GLOSSARY.md`](GLOSSARY.md) — glossário de domínio
 - [`docs/adr/`](docs/adr/) — registros de decisão de arquitetura
