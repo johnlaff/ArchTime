@@ -7,7 +7,7 @@ Instruções para agentes trabalhando neste repositório com OpenCode ou outras 
 - Responda sempre em português brasileiro.
 - Seja direto, técnico e pragmático.
 - Se encontrar erro em `test`, `typecheck`, `lint` ou `build`, corrija antes de declarar a tarefa concluída, mesmo que o erro pareça pré-existente.
-- Não poste comentários em PRs nem faça push sem autorização explícita do usuário.
+- Não poste comentários em PRs sem autorização explícita do usuário.
 
 ## Projeto
 
@@ -160,7 +160,10 @@ Regras duras:
 
 ## Regras de Git
 
-- Não fazer commit, push, amend ou PR sem pedido explícito.
+- Pode criar branch, commitar, dar push na branch, abrir PR e fazer squash merge com o job `verify` verde. Nunca dar push direto na `main`.
+- O squash merge leva título e mensagem explícitos, só no nome do dono do repositório.
+- O merge publica em produção (menos quando só mudam arquivos `.md`, `docs/` ou `plans/`): confira https://archtime.app depois do deploy.
+- Pergunte antes de: alterar dados de produção, rodar migração que apaga ou muda dados, reescrever histórico do git (amend ou force-push em commit já enviado) ou gastar dinheiro.
 - Antes de commit, revisar `git status`, `git diff` e `git log --oneline -10`.
 - Não reverter mudanças do usuário sem autorização.
 - Nunca commitar segredos, `.env.local`, tokens, dumps ou screenshots sensíveis.
