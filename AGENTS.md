@@ -133,7 +133,7 @@ Regras duras:
 - No accent personalizado, os tokens suaves (`--accent`/`--muted`/foregrounds) derivam do hex em OKLCH direto no CSS (relative color, bloco `[data-accent="custom"]` de `globals.css`); o JS decide apenas contraste de foreground/borda (provider + script anti-flash do layout, com paridade travada por teste). Não reintroduza derivação de superfície em JS/sRGB: limiar de luminância em sRGB falha para cores claras saturadas (amarelo/ciano viram superfície quase pura).
 - As fórmulas de cor de `globals.css` têm prova WCAG espelhada em teste que também lê a folha e trava drift (`custom-accent-tokens.test.ts`, `background-tint.test.ts`): quem muda a fórmula atualiza a prova no mesmo commit.
 - O reveal de tema é híbrido por necessidade: clip-path estático de raio 0 no CSS (o pseudo-elemento nasce recortado — sem flash no gap até o `ready` no mobile) + WAAPI criado em `transition.ready` (anima com snapshots prontos — sem truncamento durante a captura). Não mover a animação para keyframes CSS nem agendar WAAPI sem o clip estático.
-- Ao modificar UI, mantenha consistência com o design system documentado em `docs/` e com `CONTEXT.md`.
+- Ao modificar UI, mantenha consistência com o design system documentado em `docs/` e com `GLOSSARY.md`.
 
 ## Bibliotecas e UI
 
@@ -169,7 +169,7 @@ Regras duras:
 
 Leia quando relevante:
 
-- `CONTEXT.md` para vocabulário de domínio.
+- `GLOSSARY.md` para vocabulário de domínio.
 - `docs/adr/` para decisões arquiteturais.
 - `docs/superpowers/` para specs/planos históricos.
 - `README.md` para visão geral.
